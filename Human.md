@@ -61,6 +61,9 @@ Written 876844646 Bytes
 ``` bash
 build -l ../data/human_genomes.list -o ../indexes/human_index -k 31 -m 19 -d ./fulgor/working -g 8 -t 4 --verbose 
 
+num_kmers 1541018925
+num_super_kmers 318750933
+
 SPACE BREAKDOWN:
   minimizers: 0.440605 [bits/kmer]
   pieces: 0.298233 [bits/kmer]
