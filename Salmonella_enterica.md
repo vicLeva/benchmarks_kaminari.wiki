@@ -23,7 +23,7 @@
 |        Raptor |                  30m41s |                29.48 |                  28.0 |
 |         RAMBO |                    ~32h |                   NA |                    NA |
 |   fulgor (PC) |                  15m17s |                 6.56 |                 0.253 |
-| kaminari (PC) |                  29m53s |                13.08 |                 0.394 |
+| kaminari (PC) |                  29m53s |                13.08 |                 0.134 |
 
 ## Kaminari / fulgor space breakdown
 
@@ -33,25 +33,26 @@
 Step 1: reading files
         total k-mers: 22,105,111,708
         total m-mers: 22,109,928,350
-        total minimizers (with repetitions): 3,158,639,752
+        total minimizers (with repetitions): 3,159,959,974
 Step 2: aggregating colors
-Step 3: building the MPHF for 8,261,979 minimizers
+Step 3: building the MPHF for 5,321,066 minimizers (8,261,979 w/o canonical)
 Step 4: list deduplication and mapping
 ```
 
-+ m_num_total_integers 1,199,741,856
-+ total bits for ints = 2,994,706,286 (=347MB)
-+ total bits per offsets = 15528576 (=1.94MB)
-+ total bits = 3010234862 (=376MB)        
-+ offsets: 0.0129433 bits/int
-+ lists: 2.49613 bits/int
-+ Number of colors (lists of ids): 1,094,308
-+ The list of input filenames weights: 439756 Bytes (=0.43MB) (0.1%)
-+ The MPHF of minimizers weights: 2366936 Bytes (=2.36MB) (0.5%)
-+ Colors weight: 376279388 Bytes (=376.27MB) (91.3%)
-+ The mapping from minimizers to colors weights: 33047924 Bytes (=33.04MB) (8.1%)
++ m_num_total_integers 1,238,252,423 || (1,199,741,856 w/o canonical)
++ total bits for ints = 924,018,955 (=115MB) || 2,994,706,286 (=347MB)
++ total bits per offsets = 8170304 (=1.02MB) || 15528576 (=1.94MB)
++ total bits = 932189259 (=116MB) || 3010234862 (=376MB)        
++ offsets: 0.00659825 bits/int || 0.0129433 bits/int
++ lists: 0.746228 bits/int || 2.49613 bits/int
++ Number of colors (lists of ids): 615,403 || 1,094,308
++ The list of input filenames weights: **530676 Bytes (=0.53MB) (1%)** || 439756 Bytes (=0.43MB) (0.1%)
++ The MPHF of minimizers weights: **1563876 Bytes (=1.56MB) (1%)** || 2366936 Bytes (=2.36MB) (0.5%)
++ Colors weight: **116523692 Bytes (116.52MB) (83%)** || 376279388 Bytes (=376.27MB) (91.3%)
++ The mapping from minimizers to colors weights: **21284272 Bytes (21.28MB) (15%)** || 33047924 Bytes (=33.04MB) (8.1%)
 
-+ Written 412134023 Bytes (=412.13MB)
++ Written 139902535 (=139.90) || 412134023 Bytes (=412.13MB)
+
 
 #### Fulgor
 
