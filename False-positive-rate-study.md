@@ -10,10 +10,10 @@
 ## Results : 
 
 #### times
-[[https://github.com/vicLeva/benchmarks_kaminari/results_fp/times.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/times.png]]
 
 #### fp rate
-[[https://github.com/vicLeva/benchmarks_kaminari/results_fp/fp_rates.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/fp_rates.png]]
 
 #### times
-[[https://github.com/vicLeva/benchmarks_kaminari/results_fp/averages.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/averages.png]]
