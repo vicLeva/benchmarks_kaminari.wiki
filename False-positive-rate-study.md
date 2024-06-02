@@ -10,7 +10,7 @@
 ## Results : 
 
 #### times
-[[results_fp/times.png]]
+[[/results_fp/times.png]]
 
 #### fp rate
 [[results_fp/fp_rates.png]]
