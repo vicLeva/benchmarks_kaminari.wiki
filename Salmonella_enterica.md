@@ -50,6 +50,7 @@ Step 4: list deduplication and mapping
 + The MPHF of minimizers weights: **1563876 Bytes (=1.56MB) (1%)** || 2366936 Bytes (=2.36MB) (0.5%)
 + Colors weight: **116523692 Bytes (116.52MB) (83%)** || 376279388 Bytes (=376.27MB) (91.3%)
 + The mapping from minimizers to colors weights: **21284272 Bytes (21.28MB) (15%)** || 33047924 Bytes (=33.04MB) (8.1%)
+--> with compact vector : 15MB instead of 21MB for mapping (full index is 133MB instead of 140MB)
 
 + Written 139902535 (=139.90) || 412134023 Bytes (=412.13MB)
 
