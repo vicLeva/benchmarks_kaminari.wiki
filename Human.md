@@ -43,6 +43,7 @@ The list of input filenames weights: 953 Bytes
 The MPHF of minimizers weights: 58289522 Bytes
 Colors weight: 1036 Bytes
 The mapping from minimizers to colors weights: 818553116 Bytes
+--> with compact vector : 716MB instead of 818MB for mapping (full index weighs 774MB instead of 876MB)
 
 Written 876844646 Bytes
 	Command being timed: "./kaminari/build/kaminari build -i ../data/human_genomes.list -o kaminari/build/tmp/human_index.kaminari -k 31 -m 19 -t 4 -a -d kaminari/build/tmp -g 8 -v 1"
