@@ -44,8 +44,9 @@ Additionnal data : standard deviation for positive queries
 
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/mixed_queries.png]]
 
-Additionnal data : (#times kaminari has bigger answer set, #times fulgor has bigger answer set)
-+ r=1 : [(786, 207), (861, 352), (1281, 495), (483, 556), (691, 1146), (402, 1186), (335, 1301), (293, 1379), (168, 1523), (146, 1566), (141, 1559), (138, 1554), (145, 1549), (119, 1556), (112, 1549), (100, 1129), (93, 1138), (105, 1110), (97, 1103), (94, 1093), (93, 1092), (98, 1088), (93, 956), (92, 950), (28, 395)]
-+ r=0.9 : [(936, 175), (814, 324), (843, 474), (648, 537), (789, 579), (777, 1171), (590, 1356), (932, 1368), (1288, 1514), (1387, 1516), (833, 1475), (825, 1562), (727, 1538), (860, 1526), (776, 1534), (804, 1552), (663, 1556), (661, 1561), (665, 1555), (709, 1560), (830, 1570), (846, 1570), (797, 1563), (766, 1552), (351, 870)]
-+ r=0.8 : [(1176, 138), (1231, 287), (1079, 425), (1724, 490), (1607, 535), (1177, 1103), (1441, 1220), (1144, 1278), (1133, 1456), (1295, 1480), (1291, 1474), (1043, 1451), (1127, 1485), (1192, 1504), (1225, 1498), (1209, 1498), (1192, 1537), (1187, 1551), (1156, 1541), (1167, 1531), (1096, 1520), (1116, 1539), (972, 1555), (949, 1567), (695, 1727)]
+Additionnal data : 
+
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/r1_mixed_whoisbigger.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/r09_mixed_whoisbigger.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/r08_mixed_whoisbigger.png]]
 
