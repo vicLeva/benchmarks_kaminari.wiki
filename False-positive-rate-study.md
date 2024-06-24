@@ -1,3 +1,5 @@
+# Expe 1 
+
 + done on [Salmonella Enterica - Pangenome](https://github.com/vicLeva/benchmarks_kaminari/wiki/Salmonella_enterica).
 + query **n** seqs of size 50, 60, 70, 80, 90, 100, 150, 200, 250, ..., 950, 1000 nucleotides.
 + tried with 
@@ -17,3 +19,18 @@
 
 #### times
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/averages.png]]
+
+# Expe 2
+
+FPr(Q) = #FP - #Negatives  
+(#Negatives = all_ids - Fulgor(Q))  
+
++ Positive (sampled from indexed files) and negative (randomly generated) sequences
++ thresholds (r) : 1, 0.9, 0.8  
+
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/neg_pos_result.png]]
+
+Additionnal data : standard deviation for positive queries
++ r=1 : [0.26, 0.27, 0.26, 0.25, 0.31, 0.24, 0.16, 0.14, 0.14, 0.12, 0.12, 0.10, 0.10, 0.09, 0.09, 0.08, 0.08, 0.08, 0.07, 0.07, 0.07, 0.07, 0.07, 0.08, 0.076]
++ r=0.9 : [0.27, 0.26, 0.27, 0.25, 0.27, 0.32, 0.25, 0.27, 0.29, 0.32, 0.28, 0.29, 0.32, 0.32, 0.33, 0.35, 0.33, 0.33, 0.33, 0.35, 0.36, 0.36, 0.36, 0.34, 0.32]
++ r=0.8 : [0.28, 0.26, 0.29, 0.28, 0.28, 0.31, 0.36, 0.34, 0.35, 0.37, 0.36, 0.39, 0.40, 0.41, 0.41, 0.42, 0.42, 0.42, 0.43, 0.43, 0.44, 0.44, 0.44, 0.44, 0.45]
