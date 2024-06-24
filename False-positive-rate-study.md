@@ -24,7 +24,7 @@
 
 ### Positive and negative queries
 
-FPr(Q) = #FP - #Negatives  
+FPr(Q) = #FP / #Negatives  
 (#Negatives = all_ids - Fulgor(Q))  
 
 + Positive (sampled from indexed files) and negative (randomly generated) sequences
