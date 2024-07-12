@@ -1,5 +1,7 @@
 # Expe 1 
 
+FPr = nb_answers with at least 1FP / nb_answers 
+
 + done on [Salmonella Enterica - Pangenome](https://github.com/vicLeva/benchmarks_kaminari/wiki/Salmonella_enterica).
 + query **n** seqs of size 50, 60, 70, 80, 90, 100, 150, 200, 250, ..., 950, 1000 nucleotides.
 + tried with 
@@ -49,4 +51,16 @@ Additionnal data :
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/r1_mixed_whoisbigger.png]]
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/r09_mixed_whoisbigger.png]]
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/r08_mixed_whoisbigger.png]]
+
+# Expe 3
+
+FPr(Q) = |kaminari(Q)_recall(m) - fulgor(Q)| / |kaminari(Q)_recall(m)|  
+kaminari(Q)_recall(m) = the first m% docids of the query Q in kaminari's index (docids are sorted by #of kmers)
+
+Results for different values of m :
+
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/pos_mixed_04.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/pos_mixed_06.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/pos_mixed_08.png]]
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/results_fp/pos_mixed_1.png]]
 
