@@ -1,5 +1,6 @@
 # Results : 
 ### ecoli
+`18G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -11,6 +12,7 @@
 
 
 ### human
+`49G     ./dataset_genome_human/data -> 60 docs -> .fa.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -22,6 +24,7 @@
 
 
 ### gut
+`5.8G    ./dataset_metagenome_gut/data -> 10000 docs -> .fna.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -32,7 +35,8 @@
 | Kaminari | 4.87       | 01:54:10.00 | 102.86     |             |            |             |            |
 
 ### salmonella
-	
+`15G     ./dataset_pangenome_salmonella/data -> 10000 docs -> .fa.gz`
+
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
 | Cobs     | 39.19      | 00:26:27.00 | 35.21      | 05:37:34.00 | 40.18      | 01:41:63.00 | 40.18      |
