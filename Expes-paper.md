@@ -1,122 +1,42 @@
-Results : 
-+ ecoli
-	+ **cobs** build time : 5:00
-	+ cobs build peak : 14219004 (kb)
-	+ cobs pos query time : 0:53.87
-	+ cobs neg query time : 1:34.04
-	+ cobs index size : 16 ------
+# Results : 
+### ecoli
+
+| Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
+|----------|------------|-------------|------------|-------------|------------|-------------|------------|
+| Cobs     | 15.63      | 00:05:00.00 | 13.56      | 00:00:53.87 | 14.56      | 00:01:34.04 | 16.01      |
+| Fulgor   | 1.35       | 00:08:57.00 | 15.19      | 00:00:21.02 | 1.46       | 00:00:01.43 | 1.43       |
+| Kmindex  | 13.12      | 00:08:17.00 | 3.54       | 00:01:45.58 | 25.96      | 00:00:59.99 | 26.64      |
+| Raptor   | 19.45      | 00:04:09.00 | 19.72      | 00:00:21.51 | 19.51      | 00:00:12.40 | 19.51      |
+| Kaminari | 0.50       | 00:20:29.51 | 41.41      |             |            |             |            |
 
 
-	- **fulgor** build time : 8:57
-	- fulgor build peak : 15926812
-	- fulgor pos query time : 0:21.02
-	- fulgor neg query time : 0:01.43
-	- fulgor index size : 1.4 ------
+### human
 
-	+ **kmindex** build time : 8:17
-	+ kmindex build peak : 3712344
-	+ kmindex pos query time : 1:45.58
-	+ kmindex neg query time : 0:59.99
-	+ kmindex index size : 36 ------
-
-	- **raptor** build time : 1:49.38 + 2:19.51
-	- raptor build peak : max(2664132, 20674540)
-	- raptor pos query time : 0:21.51
-	- raptor neg query time : 0:12.40
-	- raptor index size : 20 ------
-
-	+ **kaminari** build time : 20:29.51
-	+ kaminari build peak : 43422460
-	+ kaminari pos query time : 
-	+ kaminari neg query time : 
-	+ kaminari index size : 0.512 ------
+| Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
+|----------|------------|-------------|------------|-------------|------------|-------------|------------|
+| Cobs     | 142.75     | 03:33:48.00 | 142.76     | 00:01:20:52 | 136.24     | 00:08:14:08 | 141.95     |
+| Fulgor   | 4.67       | 00:38:20.00 | 219.10     | 00:00:07.58 | 4.74       | 00:00:07.62 | 4.73       |
+| Kmindex  | 49.75      | 00:42:28.00 | 8.01       | 00:00:46.33 | 2.78       | 00:00:25.59 | 2.83       |
+| Raptor   | 10.85      | 00:41:40.00 | 256.00?    | 00:00:05.03 | 10.91      | 00:00:05.08 | 10.91      |
+| Kaminari | 1.32       | 04:01:23.00 | 256.00?    |             |            |             |            |
 
 
-+ human
-	+ **cobs** build time : 3:33:48
-	+ cobs build peak : 149690900
-	+ cobs pos query time : 1:20:52
-	+ cobs neg query time : 8:14:08
-	+ cobs index size : 143 ------
+### gut
+
+| Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
+|----------|------------|-------------|------------|-------------|------------|-------------|------------|
+| Cobs     | 15.49      | 00:09:45.00 | 14.10      | 00:55:63.00 | 15.55      | 01:37:19.00 | 16.48      |
+| Fulgor   | 12.23      | 00:53:04.00 | 49.50      | 00:00:16.34 | 12.31      | 00:00:12.90 | 12.30      |
+| Kmindex  | 24.51     | 00:25:08.00 | 2.68       | 00:02:27.79 | 63.83      | 00:02:03.20 | 62.75      |
+| Raptor   | 52.52      | 00:05:06.00 | 52.76      | 00:00:36.78 | 52.58      | 00:00:36.20 | 52.58      |
+| Kaminari | 4.87       | 01:54:10.00 | 102.86     |             |            |             |            |
+
+### salmonella
 	
-	- **fulgor** build time : 38:20
-	- fulgor build peak : 229746908
-	- fulgor pos query time : 0:07.58
-	- fulgor neg query time : 0:07.62
-	- fulgor index size : 4.7 ------
-
-	+ **kmindex** build time : 42:28
-	+ kmindex build peak : 8404700
-	+ kmindex pos query time : 0:46.33
-	+ kmindex neg query time : 0:25.59
-	+ kmindex index size : 51 ------
-
-	- **raptor** build time : 1:39.59 + 40:00.76
-	- raptor build peak : max(268436640, 12821156)
-	- raptor pos query time : 0:05.03
-	- raptor neg query time : 0:05.08
-	- raptor index size : 11 ------
-
-	+ **kaminari** build time : 4:01:23
-	+ kaminari build peak : 268435832
-	+ kaminari pos query time : 
-	+ kaminari neg query time : 
-	+ kaminari index size : 1.4 ------
-
-
-+ gut
-	+ **cobs** build time : 9:45
-	+ cobs build peak : 14785440
-	+ cobs pos query time : 0:55:63
-	+ cobs neg query time : 1:37:19
-	+ cobs index size : 16 ------
-
-	- **fulgor** build time : 53:04
-	- fulgor build peak : 51905640
-	- fulgor pos query time : 0:16.34
-	- fulgor neg query time : 0:12.90
-	- fulgor index size : 13 ------
-
-	+ **kmindex** build time : 10:54 + 14:14
-	+ kmindex build peak : max(1687840, 2807588) 
-	+ kmindex pos query time : 2:27.79
-	+ kmindex neg query time : 2:03.20
-	+ kmindex index size : 294 ------
-
-	- **raptor** build time : 1:58.25 + 3:08.21
-	- raptor build peak : max(1060472, 55318904)
-	- raptor pos query time : 0:36.78
-	- raptor neg query time : 0:36.20
-	- raptor index size : 53 ------
-
-	+ **kaminari** build time : 1:54:10
-	+ kaminari build peak : 107854292
-	+ kaminari index size : 4.9 ------
-
-+ salmonella
-	+ **cobs** build time : 26:27
-	+ cobs build peak : 36922228
-	+ cobs pos query time : 5:37:34
-	+ cobs neg query time : 1:41:63
-	+ cobs index size : 40 ------
-
-	- **fulgor** build time : 14:45
-	- fulgor build peak : 22904556
-	- fulgor pos query time : 1:01.87
-	- fulgor neg query time : 0:01.97
-	- fulgor index size : 2.3 ------
-
-	+ **kmindex** build time : 17:35 + 21:01
-	+ kmindex build peak : max(3547836, 2807552)
-	+ kmindex pos query time : 11:49.10
-	+ kmindex neg query time : 2:23.10
-	+ kmindex index size : 611 ------
-
-	- **raptor** build time : 3:49.91 + 4:57.16
-	- raptor build peak : max(2240164, 25596364)
-	- raptor pos query time : 0:47.48
-	- raptor neg query time : 0:21.39
-	- raptor index size : 25 ------
-
-	+ **kaminari** build time : 57:26
-	+ kaminari index size : 0.851 ------
+| Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
+|----------|------------|-------------|------------|-------------|------------|-------------|------------|
+| Cobs     | 39.19      | 00:26:27.00 | 35.21      | 05:37:34.00 | 40.18      | 01:41:63.00 | 40.18      |
+| Fulgor   | 2.28       | 00:14:45.00 | 21.84      | 00:01:01.87 | 2.44       | 00:00:01.97 | 2.34       |
+| Kmindex  | 42.79     | 00:38:36.00 | 3.38       | 00:11:49.10 | 61.58      | 00:02:23.10 | 62.01      |
+| Raptor   | 24.20      | 00:08:47.00 | 24.41      | 00:00:47.48 | 24.26      | 00:00:21.39 | 24.26      |
+| Kaminari | 0.83       | 00:57:26.00 | 107.88     |             |            |             |            |
