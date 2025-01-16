@@ -18,6 +18,8 @@
 
 # False positives through RBO (main result)
 
+p = 0.8
+
 ## ECOLI
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_ecoli_80_pos.png]]
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_ecoli_500_pos.png]]
