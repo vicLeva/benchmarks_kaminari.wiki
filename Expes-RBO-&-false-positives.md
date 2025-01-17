@@ -18,24 +18,44 @@
 
 # False positives through RBO (main result)
 
-p = 0.8
+# p = 0.2 (GUT only)
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.2_gut_500_pos.png]]
 
-## ECOLI
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_ecoli_80_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_ecoli_500_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_ecoli_2000_pos.png]]
+# p = 0.3 (GUT only)
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.3_gut_500_pos.png]]
 
-# HUMAN
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_human_80_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_human_500_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_human_2000_pos.png]]
+# p = 0.4 (GUT only)
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.4_gut_500_pos.png]]
 
-# GUT
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_gut_80_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_gut_500_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_gut_2000_pos.png]]
+## p = 0.8
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.8_ecoli_500_pos.png]]
+### gut
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.8_gut_500_pos.png]]
 
-# SALMONELLA
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_salmonella_80_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_salmonella_500_pos.png]]
-[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_salmonella_2000_pos.png]]
+# p = 0.85
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.85_ecoli_500_pos.png]]
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.85_gut_500_pos.png]]
+
+
+# p = 0.875
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.875_ecoli_500_pos.png]]
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.875_gut_500_pos.png]]
+
+
+# p = 0.9
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.9_ecoli_500_pos.png]]
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.9_gut_500_pos.png]]
+
+
+# p = 0.925
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.925_ecoli_500_pos.png]]
+### ecoli
+[[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_RBO_expe/figRBO_p0.925_gut_500_pos.png]]
