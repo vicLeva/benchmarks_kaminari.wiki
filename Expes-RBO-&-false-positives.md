@@ -15,6 +15,18 @@
 |            | 500  | 206               | 0.004     |   | [50000, 0, 0, 0, 0]                 |
 |            | 2000 | 149               | 0.000     |   | [50000, 0, 0, 0, 0]                 |
 
+# Short list (<10 elements), positive queries, fpr is |set_kam - set_fur| / |set_kam|
+```
+Computing FPRs for ecoli (pos queries of length 1000)
+        Size of sample : 1598  Average FPR: 0.36191114478175934
+Computing FPRs for human (pos queries of length 1000)
+        Size of sample : 73  Average FPR: 0.7983168352802669
+Computing FPRs for gut (pos queries of length 1000)
+        Size of sample : 48888  Average FPR: 0.0550825956912649
+Computing FPRs for salmonella (pos queries of length 1000)
+        Size of sample : 247  Average FPR: 0.12752189258818883
+```
+
 
 # False positives through RBO (main result)
 
