@@ -8,11 +8,13 @@
 | salmonella | [50000, 0, 0, 0, 0]                |   | [50000, 0, 0, 0, 0]                |
 
 # Short list (<10 elements), positive queries, fpr is |set_kam - set_fur| / |set_kam|
-|                            | ecoli  | gut    | human  | salmonella |
-|----------------------------|--------|--------|--------|------------|
-| FPR                        | 0.3619 | 0.0550 | 0.7983 | 0.1275     |
-| Sample size                | 1598   | 48888  | 73     | 247        |
-| #FP amongst best score set | 0      | 0      | 0      | 0          |
+|                            |  ecoli |    gut |  human | salmonella | sea-water |
+|----------------------------|-------:|-------:|-------:|-----------:|----------:|
+| FPR                        | 0.3627 | 0.0550 | 0.7983 |     0.1275 |         0 |
+| #FP                        |  80813 |  14431 |   3144 |        424 |         0 |
+| Average FP                 |  51.15 |   0.29 |  43.07 |       1.71 |         0 |
+| Sample size                |   1580 |  48923 |     73 |        247 |      5391 |
+| #FP amongst best score set |      0 |      0 |      0 |          0 |         0 |
 
 # RBO : long lists
 
