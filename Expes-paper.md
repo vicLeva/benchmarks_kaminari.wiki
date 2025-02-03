@@ -50,7 +50,7 @@
 | Kaminari | 0.81       | 00:55:58.00 | 132.70     | 00:00:22.22 | 1.17       | 00:00:02.14 | 0.89       |
 
 ### Tara
-`---G     ./dataset_metagenome_tara/data -> 12 docs -> .fastq.gz`
+`38.8G     ./dataset_metagenome_tara/data -> 12 docs -> .fastq.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
