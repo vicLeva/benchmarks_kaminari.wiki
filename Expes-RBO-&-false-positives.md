@@ -13,13 +13,33 @@
 
 
 # Short list (<10 elements), positive queries, fpr is |set_kam - set_fur| / |set_kam|
-|                            |  Ecoli |    Gut |  Human | Salmonella | Sea-water |
-|----------------------------|-------:|-------:|-------:|-----------:|----------:|
-| FPR                        | 0.3627 | 0.0550 | 0.7983 |     0.1275 |         0 |
-| #FP                        |  80813 |  14431 |   3144 |        424 |         0 |
-| Average FP                 |  51.15 |   0.29 |  43.07 |       1.71 |         0 |
-| Sample size                |   1580 |  48923 |     73 |        247 |      5391 |
-| #FP amongst best score set |      0 |      0 |      0 |          0 |         0 |
+### Kaminari
+|                            |  Ecoli |    Gut |  Human | Salmonella | 
+|----------------------------|-------:|-------:|-------:|-----------:|
+| Average FP                 |  51.15 |   0.29 |  43.07 |       1.71 |
+| Sample size                |   1580 |  48923 |     73 |        247 |
+| #FP amongst best score set |      0 |      0 |      0 |          0 |
+
+### Kmindex
+|                            |  Ecoli |    Gut |  Human | Salmonella | 
+|----------------------------|-------:|-------:|-------:|-----------:|
+| Average FP                 |   3.23 |   0.02 |  27.44 |       0.09 |
+| Sample size                |   1580 |  48923 |     73 |        247 |
+| #FP amongst best score set |      0 |      0 |      0 |          0 |
+
+### Cobs
+|                            |  Ecoli |    Gut |  Human | Salmonella | 
+|----------------------------|-------:|-------:|-------:|-----------:|
+| Average FP                 |  46.90 |   0.28 |  17.89 |      38.37 |
+| Sample size                |   1580 |  48923 |     73 |        247 |
+| #FP amongst best score set |      0 |      0 |      0 |          0 |
+
+### Raptor
+|                            |  Ecoli |    Gut |  Human | Salmonella | 
+|----------------------------|-------:|-------:|-------:|-----------:|
+| Average FP                 |  58.17 |   0.45 |  22.33 |      41.97 |
+| Sample size                |   1580 |  48923 |     73 |        247 |
+| #FP amongst best score set |     NA |     NA |     NA |         NA |
 
 # RBO : long lists
 
