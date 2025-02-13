@@ -1,6 +1,6 @@
 # Results : 
 ### ecoli
-`18G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna`
+`18G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna`  
 `5.52G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
