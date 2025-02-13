@@ -1,7 +1,7 @@
 # Results : 
 ### ecoli
 `18G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna`
-`5.5G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna.gz`
+`5.52G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -16,7 +16,7 @@
 
 
 ### human
-`49G     ./dataset_genome_human/data -> 60 docs -> .fa.gz`
+`48.53G     ./dataset_genome_human/data -> 60 docs -> .fa.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -29,7 +29,7 @@
 |2Metagraph| 3.09       | 03:09:46.00 | 279.26     | 00:04:21.97 | 3.15       | 00:00:18.39 | 3.14       |
 
 ### gut
-`5.8G    ./dataset_metagenome_gut/data -> 10000 docs -> .fna.gz`
+`5.72G    ./dataset_metagenome_gut/data -> 10000 docs -> .fna.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -43,7 +43,7 @@
 
 
 ### salmonella
-`15G     ./dataset_pangenome_salmonella/data -> 10000 docs -> .fa.gz`
+`14.17G     ./dataset_pangenome_salmonella/data -> 10000 docs -> .fa.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
@@ -56,7 +56,7 @@
 |2Metagraph| 0.60       | 01:06:08.00 | 256.90     | 03:37:45.17 | 0.81       | 00:00:10.56 | 0.69       | 
 
 ### Tara
-`38.8G     ./dataset_metagenome_tara/data -> 12 docs -> .fastq.gz`
+`38.79G     ./dataset_metagenome_tara/data -> 12 docs -> .fastq.gz`
 
 | Tools    | Index size | Build time  | Build peak | pos_q time  | pos_q peak | neg_q time  | neg_q peak |
 |----------|------------|-------------|------------|-------------|------------|-------------|------------|
