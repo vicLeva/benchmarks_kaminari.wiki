@@ -5,6 +5,13 @@
 -> compressed cumulative size : 5.25GB  
 -> 3682 files  
 
+|                  | min    | max        | avg       | median    | std     |
+|------------------|--------|------------|-----------|-----------|---------|
+| filesize (Bytes) | 62,659 | 11,482,058 | 5,233,406 | 5,254,864 | 511,753 |
+| #bp              | 55,078 | 11,139,893 | 5,137,848 | 5,162,844 | 495,513 |
+| #kmers           | 52,978 | 11,066,393 | 5,130,372 | 5,157,455 | 493,738 |
+| #minmers         | 7,610  | 1,582,653  | 732,823   | 736,647   | 70,539  |
+
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_stats/ecoli1.png]]
 [[https://github.com/vicLeva/benchmarks_kaminari/blob/main/figs_stats/ecoli2.png]]
 
