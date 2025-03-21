@@ -3,9 +3,9 @@
 ## Ecoli
 
 -> compressed cumulative size : 5.25GB  
--> 3682 files 
--> 19,504,879 color sets 
--> 2,866,305 unique color sets (15%)
+-> 3682 files  
+-> 19,504,879 color sets  
+-> 2,866,305 unique color sets (15%)  
 
 
 |        | filesize (Bytes) |        #bp |     #kmers |  #minmers | colorset size |
@@ -22,9 +22,9 @@
 ## Human
 
 -> compressed cumulative size : 48.53GB  
--> 60 files  
--> 347,434,401 color sets 
--> 6,640,549 unique color sets (2%)
+-> 60 files   
+-> 347,434,401 color sets  
+-> 6,640,549 unique color sets (2%)  
 
 |        | filesize (Bytes) |           #bp |        #kmers |    #minmers | colorset size |
 |--------|-----------------:|--------------:|--------------:|------------:|--------------:|
@@ -40,9 +40,9 @@
 ## Gut
 
 -> compressed cumulative size : 5.72GB  
--> 10000 files 
--> 762,737,139 color sets 
--> 72,474,331 unique color sets (9.5%)
+-> 10000 files  
+-> 762,737,139 color sets  
+-> 72,474,331 unique color sets (9.5%)  
 
 |        | filesize (Bytes) |       #bp |    #kmers |  #minmers | colorset size |
 |--------|-----------------:|----------:|----------:|----------:|--------------:|
@@ -58,9 +58,9 @@
 ## Salmonella
 
 -> compressed cumulative size : 14.17GB  
--> 10000 files 
--> 58,379,667 color sets 
--> 2,834,663 unique color sets (5%)
+-> 10000 files  
+-> 58,379,667 color sets  
+-> 2,834,663 unique color sets (5%)  
 
 |        | filesize (Bytes) |        #bp |     #kmers |  #minmers | colorset size |
 |--------|-----------------:|-----------:|-----------:|----------:|--------------:|
@@ -76,9 +76,9 @@
 ## Seawater
 
 -> compressed cumulative size : 38.79GB  
--> 12 files  
--> 2,484,870,564 color sets
--> 4,095 unique color sets (0.0002%)
+-> 12 files   
+-> 2,484,870,564 color sets  
+-> 4,095 unique color sets (0.0002%)  
  
 
 |        | filesize (Bytes) |           #bp |        #kmers |    #minmers | colorset size |
