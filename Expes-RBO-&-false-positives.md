@@ -1,3 +1,13 @@
+# Classic FPR
+
+| FPR (%)  |  ecoli |  human |   gut |  salmo |
+|----------|-------:|-------:|------:|-------:|
+| Kaminari |  25.61 |   1.24 |  5.83 |  32.08 |
+| Kmindex  |   5.81 |   1.06 |  0.60 |   5.00 |
+| COBS     |  25.83 |   0.87 |  5.84 |  31.64 |
+| Raptor   |  31.14 |   1.27 |  7.97 |  36.67 |
+
+
 # False positive when dealing with negative queries
 
 |            | b1 : distrib [#0, #1, #2, #3, #4+] | minimal threshold for atleast 1 FP |
