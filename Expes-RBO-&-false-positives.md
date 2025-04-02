@@ -1,3 +1,14 @@
+# Expe aligning kmindex size to kam size:
+
+
+| FPR (%)  |  ecoli |  human |   gut |  salmo |
+|----------|-------:|-------:|------:|-------:|
+| Kam_size |   0.50 |   1.24 |  4.72 |   0.81 |
+| Kmi_size |   0.50 |   1.20 |  5.43 |   0.81 |
+| Kam_FPR  |  25.61 |   1.24 |  5.83 |  32.08 |
+| Kmi_FPR  |  76.59 |   1.92 |  0.60 |  59.21 |
+
+
 # Classic FPR
 
 | FPR (%)  |  ecoli |  human |   gut |  salmo |
