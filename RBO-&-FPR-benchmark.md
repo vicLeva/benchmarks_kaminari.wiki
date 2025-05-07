@@ -12,6 +12,25 @@ _B means we aligned the index size to kaminari's index size.
 | Raptor   |  31.14 |   1.27 |  7.97 |  36.67 |  18.20 |
 | Raptor_B |  62.91 |   1.92 |  7.99 |  58.11 |  25.60 |
 
+# Aligning everyone to 10% FPR
+
+| Dataset    |     Tool |   Size |   FPR |                      Parameter |
+|------------|---------:|-------:|------:|-------------------------------:|
+| Ecoli      | Kaminari |   0.94 |  8.10 |                         (m) 27 |
+|            | Kmindex  |   2.20 | 10.03 |           (bloom-size) 5114011 |
+|            | Cobs     |  20.29 | 10.01 | (--false-positive-rate) 0.1160 |
+|            | Raptor   |  68.08 | 27.75 | (--false-positive-rate) 0.0001 |
+|            |          |        |       |                                |
+| Salmonella | Kaminari |   1.73 | 10.66 |                             27 |
+|            | Kmindex  |        |       |                                |
+|            | Cobs     |  65.28 | 10.00 |                         0.0916 |
+|            | Raptor   | 184.62 | 34.04 |                         0.0001 |
+|            |          |        |       |                                |
+| Gut        | Kaminari |   3.44 |  9.95 |                             15 |
+|            | Kmindex  |   2.71 |  9.98 |                        2327404 |
+|            | Cobs     |   4.52 | 10.01 |                         0.4224 |
+|            | Raptor   |   2.93 | 10.03 |                         0.1070 |
+
 
 # False positive when dealing with negative queries
 
