@@ -22,7 +22,7 @@ _B means we aligned the index size to kaminari's index size.
 |            | Raptor   |  68.08 | 27.75 | (--false-positive-rate) 0.0001 |
 |            |          |        |       |                                |
 | Salmonella | Kaminari |   1.73 | 10.66 |                             27 |
-|            | Kmindex  |   6.40 | 10.06 |                        5500000 |
+|            | Kmindex  |   6.40 | 10.04 |                        5590625 |
 |            | Cobs     |  65.28 | 10.00 |                         0.0916 |
 |            | Raptor   | 184.62 | 34.04 |                         0.0001 |
 |            |          |        |       |                                |
