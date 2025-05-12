@@ -19,12 +19,12 @@ _B means we aligned the index size to kaminari's index size.
 | Ecoli      | Kaminari |   0.94 |  8.10 |                         (m) 27 |
 |            | Kmindex  |   2.20 | 10.03 |           (bloom-size) 5114011 |
 |            | Cobs     |  20.29 | 10.01 | (--false-positive-rate) 0.1160 |
-|            | Raptor   |  68.08 | 27.75 | (--false-positive-rate) 0.0001 |
+|            | Raptor   |        | 10.00 | (--false-positive-rate) 0.0091 |
 |            |          |        |       |                                |
 | Salmonella | Kaminari |   1.73 | 10.66 |                             27 |
 |            | Kmindex  |   6.40 | 10.04 |                        5590625 |
 |            | Cobs     |  65.28 | 10.00 |                         0.0916 |
-|            | Raptor   | 184.62 | 34.04 |                         0.0001 |
+|            | Raptor   |        | 11.50 |                         0.0001 |
 |            |          |        |       |                                |
 | Gut        | Kaminari |   3.44 |  9.95 |                             15 |
 |            | Kmindex  |   2.71 |  9.98 |                        2327404 |
