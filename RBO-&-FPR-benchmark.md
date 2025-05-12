@@ -26,7 +26,7 @@ _B means we aligned the index size to kaminari's index size.
 |            | Cobs     |  65.28 | 10.00 |                         0.0916 |
 |            | Raptor   |        | 11.50 |                         0.0001 |
 |            |          |        |       |                                |
-| Gut        | Kaminari |   3.44 |  9.95 |                             15 |
+| Gut        | Kaminari |   3.44 |  9.95 |                             19 |
 |            | Kmindex  |   2.71 |  9.98 |                        2327404 |
 |            | Cobs     |   4.52 | 10.01 |                         0.4224 |
 |            | Raptor   |   2.93 | 10.03 |                         0.1070 |
