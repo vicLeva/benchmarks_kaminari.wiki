@@ -1,3 +1,5 @@
+**Might be outdated, refer to paper Results section tables and Appendix tables** 
+
 # Results : 
 ### ecoli
 `18G     ./dataset_genome_ecoli/data -> 3682 docs -> .fna`  
